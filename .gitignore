@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Xcode build artifacts
+build/
+DerivedData/
+*.xcuserstate
+
+# Xcode user-specific files
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# XcodeGen regenerates this from project.yml
+FitbitBridge.xcodeproj/
+
+# Claude / agent dirs
+.claude/
+.aider*
+.cursor/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+
+# CocoaPods (we don't use it, but just in case)
+Pods/
